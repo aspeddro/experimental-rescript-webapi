@@ -55,7 +55,7 @@ external has: (formData, string) => bool = "has"
 [Read more on MDN](https://developer.mozilla.org/docs/Web/API/FormData/keys)
 */
 @send
-external keys: formData => Iterator.t<string> = "keys"
+external keys: formData => Iterator.t<string, string, string> = "keys"
 
 /**
 [Read more on MDN](https://developer.mozilla.org/docs/Web/API/FormData/set)

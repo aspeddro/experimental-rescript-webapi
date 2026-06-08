@@ -43,7 +43,7 @@ Returns key/value pairs in the same order as they appear in the query string.
 [Read more on MDN](https://developer.mozilla.org/docs/Web/API/URLSearchParams/entries)
 */
 @send
-external entries: urlSearchParams => Iterator.t<(string, string)> = "entries"
+external entries: urlSearchParams => Iterator.t<string, string, string> = "entries"
 
 /**
 Returns the first value associated to the given search parameter.
@@ -71,7 +71,7 @@ Returns an iterator allowing iteration through all keys contained in this object
 [Read more on MDN](https://developer.mozilla.org/docs/Web/API/URLSearchParams/keys)
 */
 @send
-external keys: urlSearchParams => Iterator.t<string> = "keys"
+external keys: urlSearchParams => Iterator.t<string, string, string> = "keys"
 
 /**
 Sets the value associated to a given search parameter to the given value. If there were several values, delete the others.
@@ -98,4 +98,4 @@ Returns an iterator allowing iteration through all values contained in this obje
 [Read more on MDN](https://developer.mozilla.org/docs/Web/API/URLSearchParams/values)
 */
 @send
-external values: urlSearchParams => Iterator.t<string> = "values"
+external values: urlSearchParams => Iterator.t<string, string, string> = "values"
